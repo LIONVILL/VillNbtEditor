@@ -1,0 +1,15 @@
+name: VillNbtEditor
+version: '${version}'
+authors: [Villoni, t.me/VilloniQ]
+prefix: [VillNbtEditor]
+
+
+main: com.villoni.VillNbtEditor.VillNbtEditor
+depend: [NBTAPI]
+api-version: '1.21'
+
+commands:
+  vn:
+    description: NBT редактор от Villoni
+    permission: VillNbtEditor.cmd
+    usage: /vn <игрок> <тег> [значение]
